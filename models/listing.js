@@ -5,13 +5,12 @@ const listingSchema = new Schema({
 
     title: {
         type: String,
-        require: true,
+        required: true,
     },
     description: String,
     image: {
-        type: String,
-        default: "https://www.khaosok.com/wp-content/uploads/2016/07/CoconutPalm.jpg",
-        set: (v) => v === "" ? "https://www.khaosok.com/wp-content/uploads/2016/07/CoconutPalm.jpg" : v,
+        filename: String,
+        url: String,
     },
     price: Number,
     location: String,
